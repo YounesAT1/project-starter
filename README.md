@@ -1,6 +1,6 @@
 # Project Starter
 
-Next.js 16 App Router, React 19, strict TypeScript, Tailwind CSS v4, and shadcn/ui. The homepage is a Server Component with a client-side theme toggle. The theme follows the system preference until a user selects light or dark mode.
+Next.js 16 App Router Project Starter, React 19, strict TypeScript, Tailwind CSS v4, and shadcn/ui. The homepage is a Server Component with a client-side theme toggle. The theme follows the system preference until a user selects light or dark mode.
 
 ## Getting started
 
