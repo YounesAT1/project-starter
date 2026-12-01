@@ -1,0 +1,5 @@
+allowBuilds:
+  sharp: false
+overrides:
+  # Keep the shadcn CLI's glob matcher on a patched release.
+  "@ts-morph/common>minimatch": 11.0.9
