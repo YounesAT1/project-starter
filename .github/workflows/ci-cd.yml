@@ -50,7 +50,7 @@ jobs:
           docker run --detach --name project-starter-ci \
             --publish 127.0.0.1:3100:3000 project-starter:ci
           trap 'docker logs project-starter-ci; docker rm --force project-starter-ci >/dev/null' EXIT
-          curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 1 \
+          curl --fail --silent --show-error --retry 15 --retry-all-errors --retry-delay 1 \
             --max-time 5 --output /dev/null "$PLAYWRIGHT_BASE_URL/"
           pnpm test:e2e
 
